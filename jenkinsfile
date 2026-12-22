@@ -4,8 +4,8 @@ pipeline {
     environment {
         REGISTRY = 'localhost:5000'
         IMAGE_NAME = 'student-demo-app'
-        PYTHON = 'C:\\Users\\nayak\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
-        DOCKER = 'C:\\Users\\nayak\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe'
+        PYTHON = 'C:\Users\spoor\AppData\Local\Programs\Python\Python310\python.exe'
+        DOCKER = 'C:\Users\spoor\AppData\Local\Programs\DockerDesktop\resources\bin\docker'
     }
 
     stages {
